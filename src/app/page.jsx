@@ -4,14 +4,16 @@ import { ActivityFeed } from "@/components/dashboard/ActivityFeed";
 
 export default function DashboardPage() {
   return (
-    <div className="relative space-y-6">
+    <div className="relative flex flex-col gap-6">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
       >
-        <div className="absolute -left-24 top-0 h-[420px] w-[420px] rounded-full bg-[#4f46e5] opacity-[0.07] blur-3xl" />
-        <div className="absolute -right-16 top-32 h-[360px] w-[360px] rounded-full bg-indigo-600 opacity-[0.05] blur-3xl" />
-        <div className="absolute bottom-0 left-1/3 h-[280px] w-[280px] rounded-full bg-violet-700 opacity-[0.06] blur-3xl" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(49,46,129,0.35),_transparent_55%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-indigo-950/40 via-zinc-950 to-zinc-950" />
+        <div className="absolute -left-24 top-0 h-[480px] w-[480px] rounded-full bg-indigo-600/10 blur-3xl" />
+        <div className="absolute right-0 top-1/4 h-[400px] w-[400px] rounded-full bg-cyan-600/8 blur-3xl" />
+        <div className="absolute bottom-0 left-1/2 h-[300px] w-[600px] -translate-x-1/2 rounded-full bg-violet-900/10 blur-3xl" />
       </div>
 
       <header className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
@@ -26,10 +28,10 @@ export default function DashboardPage() {
 
         <button
           type="button"
-          className="group flex h-8 w-full items-center gap-2.5 rounded-md border border-zinc-800/60 bg-zinc-900/30 px-3 text-left backdrop-blur-sm transition-colors hover:border-zinc-700/70 hover:bg-zinc-900/50 sm:w-64"
+          className="group flex h-8 w-full items-center gap-2.5 rounded-lg border border-zinc-800/50 bg-zinc-950/40 px-3 text-left backdrop-blur-md transition-all hover:border-indigo-500/30 hover:shadow-[0_0_20px_rgba(79,70,229,0.06)] sm:w-64"
         >
           <Search
-            className="h-3.5 w-3.5 shrink-0 text-zinc-500 transition-colors group-hover:text-zinc-400"
+            className="h-3.5 w-3.5 shrink-0 text-zinc-500 transition-colors group-hover:text-indigo-400/80"
             strokeWidth={1.75}
           />
           <span className="flex-1 text-xs text-zinc-500 transition-colors group-hover:text-zinc-400">

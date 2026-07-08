@@ -10,6 +10,8 @@ export function Navbar({ onMenuClick }) {
   const { getPageTitle, notifications } = useApp();
   const pageTitle = getPageTitle(pathname);
   const isDashboard = pathname === "/";
+  const hasPageHeader =
+    isDashboard || pathname === "/live-agents" || pathname === "/leads";
 
   return (
     <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-zinc-800/50 bg-[#09090b]/95 px-4 backdrop-blur-sm sm:px-6">
@@ -23,7 +25,7 @@ export function Navbar({ onMenuClick }) {
           <Menu className="h-4 w-4 text-zinc-400" strokeWidth={1.75} />
           <span className="sr-only">Open navigation</span>
         </Button>
-        {!isDashboard && (
+        {!hasPageHeader && (
           <h1 className="text-sm font-semibold tracking-tight text-white">
             {pageTitle}
           </h1>
